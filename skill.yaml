@@ -1,0 +1,5 @@
+name: "agent-ready-listing"
+title: "Agent-Ready Listing — بطاقة منتج يختارها الوكيل"
+description: "Audits one digital product listing (Gumroad, Payhip, Etsy, Shopify, WooCommerce or general) with a 100 point rubric built for AI buying agents, ranks its five worst errors, and rewrites it so an agent can quote it as a ready answer, without inventing any fact."
+category: "Shopping"
+include_in_prompt: true
