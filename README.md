@@ -34,7 +34,7 @@ Shopify، WooCommerce، ولا عامة) بسلّم 100 نقطة على خمسة
 3. املا الفجوات المعلّمة (اسم الصانع، سياسة الاسترجاع، حجم الملف…)
    وعاود شغّل: فجوة مملوءة ترفع النقاط أكثر من أي تغيير في الصياغة.
 
-اللغات: العناوين الأساسية بالعربية أولاً — ما تحصل عليه / الصيغة /
+اللغات: العناوين الأساسية بأربع لغات — ما تحصل عليه / الصيغة /
 المتطلبات / الترخيص / التسليم — مع الإنجليزية والفرنسية والإسبانية
 مقابلة ليها. إعادة الكتابة تبقى بلغة بطاقتك.
 
@@ -81,9 +81,13 @@ an unstated refund policy, an unstated file size.
 3. Fill the flagged gaps (maker name, refund policy, file size…) and
    re-run: a filled gap raises the score more than any wording change.
 
-Languages: Arabic-first headings — ما تحصل عليه / الصيغة / المتطلبات /
+Languages: 4-language headings — ما تحصل عليه / الصيغة / المتطلبات /
 الترخيص / التسليم — with English, French and Spanish mapped onto them.
 The rewrite keeps the language of your listing.
 
 Want the local program with the deterministic code scorer, store mode
 (CSV/JSON) and competitor comparison? The Pro is $19 one-time.
+
+## Pro version — $19
+
+Agent-Ready Listing Pro: [Gumroad](https://dagdog2.gumroad.com/l/qskysi) · [Payhip](https://payhip.com/b/S4W6z)
